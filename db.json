@@ -1,0 +1,47 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Remera básica blanca",
+      "precio": 8500,
+      "stock": 40,
+      "categoriaId": 1
+    },
+    {
+      "nombre": "pantalon",
+      "precio": 1111,
+      "stock": 9,
+      "categoriaId": "AJgRhoGwLMk",
+      "id": "R_BK-W_jDd0"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "nombre": "Remeras",
+      "descripcion": "Remeras lisas y estampadas"
+    },
+    {
+      "nombre": "pantalon",
+      "descripcion": "largo",
+      "id": "AJgRhoGwLMk"
+    }
+  ],
+  "movimientos": [
+    {
+      "id": "1",
+      "productoId": 1,
+      "tipo": "entrada",
+      "cantidad": 20,
+      "fecha": "2025-07-01"
+    },
+    {
+      "productoId": "R_BK-W_jDd0",
+      "tipo": "entrada",
+      "cantidad": 6,
+      "fecha": "2026-06-25",
+      "id": "GkMZw8WA4X8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
